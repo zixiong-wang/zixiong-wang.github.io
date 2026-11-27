@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PMTT Series | Zixiong Wang</title>
+  <meta name="description" content="The PMTT Series introduces a new patch representation object, patch feature space, physical modeling foundation, and New Physics Question Space.">
+  <link rel="canonical" href="https://zixiong-wang.github.io/pmtt/">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="project">
+<div class="shell">
+<main>
+<header class="hero">
+<a class="back" href="/">← Zixiong Wang</a>
+<h1>PMTT</h1><p class="subtitle">New Representation Object, New Patch Feature Space, New Physical Modeling Foundation, New Physics Question Space</p><div class="intro">
+<p>PMTT is a research program that reconstructs the representation object associated with one image patch, opens a new patch feature space, establishes a new foundation for deep-learning physical modeling, and opens a New Physics Question Space.</p>
+<p>The foundational PMTT work extends one canonical token into a Representation State Family and develops four connected questions: how same-patch information should be acquired; how information in the feature space can be effectively tested and learned; what intrinsic laws organize the resulting space; and how the acquired information should be represented. Its frozen-DINOv3, zero-post-training realization answers these questions through Dense Orbital Views, Visible-to-Hidden Prediction, controlled intrinsic analysis, and Center, Observed, and Manifold. The resulting geometry is structured, predictive, low-dimensional, energy-concentrated, patch-specific, and broadly useful across common visual downstream tasks.</p>
+<p>PMTT Physics then discovers that the static Manifold geometry of this feature space independently explains part of future physical dynamics in controlled synthetic physics and physically grounded real-world motion observed in real video. The discovery precedes temporal future-prediction learning, changes the starting point of deep-learning physical modeling, and exposes an alignment between static observation geometry and physical-time evolution that current deep-learning and physical theories may not directly explain.</p>
+</div><div class="links"><a class="primary" href="https://arxiv.org/abs/2610.41814">PMTT Paper</a> <a href="https://github.com/zixiong-wang/PMTT">PMTT Code</a> <a class="primary" href="https://zenodo.org/records/23984040">PMTT Physics Paper</a> <a href="https://github.com/zixiong-wang/PMTT-physics">PMTT Physics Code</a></div>
+</header><section class="page-section">
+<h2>What PMTT Establishes</h2><div class="foundations">
+<article class="foundation">
+<h3>New Representation Object</h3>
+<p>PMTT extends one canonical patch token into a canonical-centered Representation State Family. The canonical token remains the center, while identity-preserving observations expose additional lawful states owned by the same patch.</p>
+</article>
+<article class="foundation">
+<h3>New Patch Feature Space — Patch Observation Feature Space</h3>
+<p>The Canonical State, same-patch observation states, and their structured relations form Patch Observation Feature Space.</p>
+<p>PMTT studies this space through four matched question-realization pairs: acquisition through Dense Orbital Views; effective testing and learning through Visible-to-Hidden Prediction; intrinsic laws through controlled geometric analysis; and organization through Center, Observed, and Manifold. The resulting space is structured, predictive, low-dimensional, energy-concentrated, patch-specific, and increasingly compact with backbone scale. Across six common visual downstream tasks, Manifold improves 23 of 24 task-scale conditions over Center, with the largest gain on MegaDepth-1500 physical correspondence: P@10 increases from 20.83 to 28.65.</p>
+</article>
+<article class="foundation">
+<h3>New Physical Modeling Foundation</h3>
+<p>Existing world models and predictive systems learn future-relevant structure from temporal transitions, future targets, actions, interactions, or video.</p>
+<p>PMTT Physics shows that a current static image already contains source-conditioned geometry aligned with future physical variation before present-to-future prediction is learned. Future modeling can therefore begin from structured static support geometry and focus on selecting its direction, sign, magnitude, timing, interaction, and rollout.</p>
+</article>
+<article class="foundation">
+<h3>New Physics Question Space</h3>
+<p>PMTT Physics discovers that geometry formed by statically re-observing one fixed physical state aligns with representation change caused by its later physical evolution.</p>
+<p>Current physical theory may not directly explain why the fundamentally different Observation and Physical-Time axes align inside a frozen representation trained only from static images. Current deep-learning theory may not directly explain it either, because no temporal future-prediction objective constructs the geometry. The alignment is systematically organized by current physical state and constraints, creating a new physical question whose explanatory theory does not yet exist.</p>
+</article>
+</div>
+</section><section class="page-section study" id="pmtt">
+<h2>PMTT: A Patch is More Than a Token</h2><p class="subtitle study-subtitle">A New Patch Representation Object and a New Patch Feature Space</p><section class="subsection">
+<h3>Scientific Starting Point</h3>
+<p>A Vision Transformer conventionally returns one canonical token for each image patch. PMTT asks whether that token is the complete representation of the patch or one realized state under one observation condition.</p>
+<p>Identity-preserving re-observations expose additional states owned by the same patch, forming a Representation State Family and Patch Observation Feature Space.</p>
+</section>
+<section class="subsection">
+<h3>Four Questions and Their Realizations</h3>
+<dl class="questions">
+<dt>Observation Acquisition — Dense Orbital Views</dt><dd>Acquire broad same-patch variation while preserving patch identity.</dd><dt>Effective Testing and Learning of Feature-Space Information — Visible-to-Hidden Prediction</dt><dd>Use observed Visible states to test and learn whether the feature space contains structure that predicts disjoint Hidden states.</dd><dt>Intrinsic Laws — Controlled Geometric Analysis</dt><dd>Determine whether the space is structured, predictive, low-dimensional, energy-concentrated, patch-specific, and systematically shaped by backbone scale.</dd><dt>Representation Organization — Center, Observed, and Manifold</dt><dd>Separate the value of acquiring additional same-patch states from the value of organizing the same information geometrically.</dd>
+</dl>
+</section>
+<section class="subsection">
+<h3>Current Realization</h3>
+<p>PMTT uses frozen DINOv3 S, B, L, and H+ backbones with no neural representation post-training. Center retains the canonical state. Observed retains sixteen actual Visible states. Manifold organizes exactly the same Visible information as a bounded continuous geometry of rank at most eight. Sixteen disjoint Hidden states evaluate predictive structure.</p>
+</section>
+<section class="subsection">
+<h3>Intrinsic Laws</h3>
+<p>Manifold explains 70.8–79.6% of Hidden variation and exceeds Observed on more than 95% of anchors at every backbone scale. Patch Observation Feature Space has an effective rank of approximately two, concentrates most of its energy in the first few directions, belongs specifically to the represented patch, and becomes increasingly compact with backbone scale.</p>
+</section>
+<section class="subsection">
+<h3>Downstream Consequences</h3>
+<p>Across six common visual downstream tasks—semantic correspondence, video propagation, outdoor physical correspondence, indoor physical correspondence, depth, and semantic segmentation—Observed exceeds Center in 21 of 24 task-scale conditions, while Manifold exceeds Center in 23 of 24.</p>
+<p>MegaDepth-1500 physical correspondence produces the largest improvement. At DINOv3-S, P@10 increases from 20.83 for Center to 27.64 for Observed and 28.65 for Manifold, giving a total gain of 7.82 percentage points. MegaDepth follows Center &lt; Observed &lt; Manifold at every backbone scale.</p>
+<p>ADE20K further shows that geometric organization can recover value that direct aggregation of additional states loses.</p>
+</section>
+<section class="subsection">
+<h3>Representation Consequence</h3>
+<p>A canonical token is a powerful patch interface, but it does not expose the complete patch representation already present in a pretrained visual backbone.</p>
+</section><div class="links"><a class="primary" href="https://arxiv.org/abs/2610.41814">Read the PMTT Paper</a> <a href="https://github.com/zixiong-wang/PMTT">View the PMTT Code</a></div>
+</section><section class="page-section study" id="pmtt-physics">
+<h2>PMTT Physics: A Patch in a Static Image Can Explain Part of the Future Dynamics</h2><p class="subtitle study-subtitle">A New Physical Modeling Foundation and a New Physics Question Space</p><section class="subsection">
+<h3>The Existing Paradigm</h3>
+<p>World models and predictive representation systems learn present-to-future relations from temporal transitions, future targets, actions, interactions, or video. Even when they receive only the present state at inference, their future-relevant structure has been acquired through temporal or predictive training.</p>
+</section>
+<section class="subsection">
+<h3>The PMTT Physics Discovery</h3>
+<p>PMTT Physics begins before that temporal learning stage. Frozen DINOv3 constructs a Representation State Family and continuous Manifold from one current static image, with future states introduced only after the source geometry has been completed and fixed.</p>
+<p>This static geometry independently explains part of future physical dynamics in a controlled synthetic physical world and in physically grounded real-world motion observed in real video. The effect is low-dimensional, multi-directional, robust across DINOv3 scales, and strengthened substantially by continuous Manifold organization.</p>
+</section>
+<section class="subsection">
+<h3>New Physical Modeling Foundation</h3>
+<p>Future-relevant latent structure can already exist in the geometry of the current static state before temporal future-prediction learning begins.</p>
+<p>Physical modeling can therefore be separated into static source-conditioned support geometry and a later learned temporal or action-conditioned flow. The support geometry provides future-relevant directions, while later learning determines their selection, sign, magnitude, timing, interaction, and rollout.</p>
+</section>
+<section class="subsection">
+<h3>Observation Axis and Physical-Time Axis</h3>
+<p>The Observation axis changes how one fixed physical state is seen. The Physical-Time axis records how the physical state itself evolves.</p>
+<p>These axes arise from fundamentally different processes, yet PMTT Physics finds that their representation-space directions align strongly and systematically.</p>
+</section>
+<section class="subsection">
+<h3>New Physics Question Space</h3>
+<p>Current physical theory may not directly explain why static re-observation geometry inside an image-pretrained frozen representation aligns with later physical evolution. Current deep-learning theory may not directly attribute the result to temporal prediction either, because no future-prediction objective, temporal transition, action signal, or video supervision constructs the geometry.</p>
+<p>The alignment depends on current configuration, constraint axis, joint location, and motion family. It survives strong visual, geometric, and object-shared alternatives and follows persistent physical identity in real video.</p><p class="central-question">
+Why does static Observation-axis geometry align with Physical-Time evolution, and why is this alignment organized by the current physical state and constraints?
+</p>
+</section>
+<section class="subsection">
+<h3>Key Evidence</h3>
+<p>On the untouched synthetic physical cohort, the first four static Lawful32 directions explain 29.02–35.50% of future tangent variation across DINOv3 S, B, and L. Random subspaces explain only 0.39–1.04%.</p>
+<p>In real natural-video evaluation, the effect reaches 23.50–27.58%. On the complete eligible DINOv3-B natural-video substrate, the static geometry explains 23.03% at one frame and 21.82% at four frames.</p>
+<p>Manifold organization improves future-state coverage by 29.38–31.55 percentage points in synthetic physics and by 19.32 and 12.69 points at one-frame and four-frame horizons in full natural video.</p>
+</section>
+<section class="subsection">
+<h3>Scientific Consequence</h3>
+<p>A patch in one static image can explain part of the future before any temporal future-prediction mechanism is introduced.</p>
+<p>This establishes a new starting point for deep-learning physical modeling and opens a physically structured question that current deep-learning and physical theories may not directly explain.</p>
+</section><div class="links"><a class="primary" href="https://zenodo.org/records/23984040">Read the PMTT Physics Paper</a> <a href="https://github.com/zixiong-wang/PMTT-physics">View the PMTT Physics Code</a></div>
+</section><section class="page-section">
+<h2>One Research Program</h2><p>PMTT reconstructs the representation object of one image patch, opens Patch Observation Feature Space, connects four scientific questions to four corresponding realizations, discovers the intrinsic laws of that space, and demonstrates broad downstream value across six common visual downstream tasks.</p>
+<p>PMTT Physics then shows that its static Manifold geometry independently explains part of future physical dynamics before present-to-future learning begins.</p>
+<p>Together, the two studies establish a new representation object, a new patch feature space, a new physical modeling foundation, and a New Physics Question Space that current deep-learning and physical theories may not directly explain.</p>
+</section><section class="page-section">
+<h2>Papers and Code</h2><article class="card">
+<h3>A Patch is More Than a Token</h3><p class="fields">Zixiong Wang and Haiping Ma, 2026</p><div class="links"><a href="https://arxiv.org/abs/2610.41814">Paper</a> <a href="https://github.com/zixiong-wang/PMTT">Code</a></div><details><summary>BibTeX</summary><pre><code>@article{wang2026patch,
+  title={A Patch is More Than a Token},
+  author={Wang, Zixiong and Ma, Haiping},
+  journal={arXiv preprint arXiv:2610.41814},
+  year={2026}
+}</code></pre></details>
+</article><article class="card">
+<h3>A Patch in a Static Image Can Explain Part of the Future Dynamics</h3><p class="fields">Zixiong Wang and Haiping Ma, 2026</p><div class="links"><a href="https://zenodo.org/records/23984040">Paper</a> <a href="https://github.com/zixiong-wang/PMTT-physics">Code</a></div><details><summary>BibTeX</summary><pre><code>@article{wang2026staticpatch,
+  title={A Patch in a Static Image Can Explain Part of the Future},
+  author={Wang, Zixiong and Ma, Haiping},
+  year={2026},
+  doi={10.5281/zenodo.23984040}
+}</code></pre></details>
+</article>
+</section><section class="page-section">
+<h2>Contact</h2><p>For questions and research discussions related to PMTT:</p><p><a href="mailto:zixiongwang.ai@outlook.com">zixiongwang.ai@outlook.com</a></p>
+</section>
+</main>
+<footer class="footer">© 2026 Zixiong Wang</footer>
+</div>
+</body>
+</html>
